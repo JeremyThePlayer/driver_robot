@@ -1,6 +1,6 @@
 {
-  "name": "Arm dashboard",
-  "short_name": "Arm",
+  "name": "Modular Robot Controler",
+  "short_name": "M.R.C",
   "start_url": ".",
   "display": "standalone",
   "orientation": "landscape",
